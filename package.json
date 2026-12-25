@@ -1,0 +1,35 @@
+{
+ "name": "plantain-manager",
+ "private": true,
+ "type": "module",
+ "scripts": {
+  "setup": "tsx --env-file=.env server/setup.ts",
+  "start": "tsx server/index.ts",
+  "check": "tsc && tsc -p web",
+  "test": "node tests/db.mjs && tsx tests/server.ts",
+  "build": "vite build web --config vite.config.js",
+  "local": "tsx --env-file=.env server/index.ts"
+ },
+ "dependencies": {
+  "lucide-react": "^0.383.0",
+  "pg": "8.13.1",
+  "react": "18.3.1",
+  "react-dom": "18.3.1",
+  "tsx": "4.20.6"
+ },
+ "devDependencies": {
+  "@electric-sql/pglite": "0.2.12",
+  "@types/node": "22.9.0",
+  "@types/pg": "8.11.10",
+  "@types/react": "18.3.11",
+  "@types/react-dom": "18.3.1",
+  "autoprefixer": "10.4.20",
+  "postcss": "8.4.47",
+  "tailwindcss": "3.4.14",
+  "typescript": "5.6.3",
+  "vite": "5.4.10"
+ },
+ "engines": {
+  "node": "22.x"
+ }
+}
